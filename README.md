@@ -1,4 +1,4 @@
-# AI Voice Agent Safety & Invariant Verification
+# VoiceAudit: Deterministic Safety & Compliance Engine for Voice Agents
 
 A deterministic, multi-core validation framework to continuously audit autonomous AI voice agents operating at **100,000+ daily calls** against policy violations, temporal compliance invariants, and safety breaches—both offline/batch (`VoiceAgentAuditor`) and incrementally mid-call (`LiveCallSession`).
 
